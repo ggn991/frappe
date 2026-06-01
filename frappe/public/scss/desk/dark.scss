@@ -1,0 +1,699 @@
+$check-icon-dark: url("data:image/svg+xml, <svg viewBox='0 0 8 7' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M1 4.00001L2.66667 5.80001L7 1.20001' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+[data-theme="dark"],
+[data-theme="dark glass"] {
+	--neutral: var(--neutral-black);
+	--invert-neutral: var(--neutral-white);
+	// TODO: Update Pallete for dark mode.
+	--gray-700: #383838;
+	--gray-800: #232323;
+
+	// Type Colors
+	--text-neutral: var(--gray-50);
+	--text-dark: var(--gray-900);
+	--text-muted: var(--gray-400);
+	--text-light: var(--gray-300);
+	--text-color: var(--gray-50);
+	--heading-color: var(--gray-50);
+
+	// SVG Colors
+	--icon-fill: transparent;
+	--icon-stroke: var(--gray-300);
+
+	// Error colors
+	--error-bg: var(--red-800);
+	--error-border: var(--red-400);
+
+	// Layout Colors
+	--bg-color: var(--gray-900);
+	--fg-color: var(--gray-900);
+	--subtle-accent: var(--gray-800);
+	--subtle-fg: var(--gray-700);
+	--fg-hover-color: var(--gray-800);
+	--card-bg: var(--gray-900);
+	--disabled-text-color: var(--gray-400);
+	--disabled-control-bg: var(--gray-800);
+	--control-bg: var(--gray-800);
+	--control-bg-on-gray: var(--gray-800);
+	--awesomebar-focus-bg: var(--control-bg);
+	--awesomplete-hover-bg: var(--gray-800);
+	--modal-bg: var(--gray-900);
+	--toast-bg: var(--modal-bg);
+	--popover-bg: var(--bg-color);
+
+	// Button Colors
+	--btn-default-bg: var(--gray-800);
+	--btn-default-hover-bg: var(--gray-700);
+	--btn-ghost-hover-bg: var(--gray-800);
+	--btn-primary: var(--gray-300);
+
+	// Border Colors
+	--border-primary: var(--gray-200);
+
+	// Background Text Color Pairs
+	--bg-blue: var(--blue-600);
+	--bg-light-blue: var(--blue-600);
+	--bg-dark-blue: var(--blue-900);
+	--bg-green: var(--green-900);
+	--bg-yellow: var(--yellow-700);
+	--bg-orange: var(--orange-700);
+	--bg-red: var(--red-600);
+	--bg-gray: var(--gray-600);
+	--bg-grey: var(--gray-600);
+	--bg-darkgrey: var(--gray-600);
+	--bg-dark-gray: var(--gray-500);
+	--bg-light-gray: var(--gray-800);
+	--bg-purple: var(--purple-700);
+	--bg-pink: var(--pink-700);
+	--bg-cyan: var(--cyan-800);
+
+	--text-on-blue: var(--blue-50);
+	--text-on-light-blue: var(--blue-50);
+	--text-on-dark-blue: var(--blue-300);
+	--text-on-green: var(--green-100);
+	--text-on-yellow: var(--yellow-50);
+	--text-on-orange: var(--orange-100);
+	--text-on-red: var(--red-50);
+	--text-on-gray: var(--gray-50);
+	--text-on-grey: var(--gray-50);
+	--text-on-darkgrey: var(--gray-200);
+	--text-on-dark-gray: var(--gray-200);
+	--text-on-light-gray: var(--gray-100);
+	--text-on-purple: var(--purple-100);
+	--text-on-pink: var(--pink-100);
+	--text-on-cyan: var(--cyan-100);
+
+	// alert colors
+	--alert-text-danger: var(--red-300);
+	--alert-text-warning: var(--yellow-300);
+	--alert-text-info: var(--blue-300);
+	--alert-text-success: var(--green-300);
+	--alert-bg-danger: var(--red-900);
+	--alert-bg-warning: var(--yellow-900);
+	--alert-bg-info: var(--blue-900);
+	--alert-bg-success: var(--green-900);
+
+	--sidebar-select-color: var(--gray-800);
+
+	--scrollbar-thumb-color: var(--gray-600);
+	--scrollbar-track-color: var(--gray-700);
+
+	--timeline-badge-color: var(--gray-500);
+	--timeline-badge-bg: var(--gray-900);
+
+	--shadow-inset: var(--fg-color);
+	--border-color: var(--gray-800);
+	--dark-border-color: var(--gray-600);
+	--table-border-color: var(--border-color);
+	--highlight-color: var(--gray-700);
+	--yellow-highlight-color: var(--yellow-700);
+
+	--btn-group-border-color: var(--gray-700);
+
+	--placeholder-color: var(--gray-700);
+
+	--highlight-shadow: 1px 1px 10px var(--blue-900), 0px 0px 4px var(--blue-500);
+
+	--shadow-base: 0px 4px 8px rgba(114, 176, 233, 0.06), 0px 0px 4px rgba(112, 172, 228, 0.12);
+
+	// "diff" colors
+	--diff-added: var(--green-800);
+	--diff-removed: var(--red-800);
+	--diff-changed: var(--blue-800);
+
+	// sidebar toggle
+	.page-title .sidebar-toggle-btn {
+		--icon-stroke: var(--gray-300);
+	}
+
+	// progress bar
+	--progress-bar-bg: var(--light);
+	.progress {
+		background-color: var(--gray-700);
+	}
+
+	// input
+	--input-disabled-bg: none;
+
+	// checkbox
+	--checkbox-focus-shadow: var(--focus-default);
+
+	input[type="checkbox"] {
+		appearance: none !important;
+		-webkit-appearance: none !important;
+		width: 16px !important;
+		height: 16px !important;
+		background-color: rgba(255, 255, 255, 0.08) !important;
+		border: 1px solid rgba(255, 255, 255, 0.2) !important;
+		border-radius: 4px !important;
+		display: inline-flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+		cursor: pointer !important;
+		position: relative !important;
+		vertical-align: middle !important;
+		transition: all 0.2s ease-in-out !important;
+		outline: none !important;
+
+		&:hover {
+			border-color: rgba(255, 255, 255, 0.35) !important;
+			background-color: rgba(255, 255, 255, 0.12) !important;
+		}
+
+		&:checked {
+			background-color: #007bff !important;
+			border-color: #007bff !important;
+			background-image: none !important;
+
+			&::after {
+				content: "" !important;
+				width: 5px !important;
+				height: 9px !important;
+				border: solid #ffffff !important;
+				border-width: 0 2px 2px 0 !important;
+				transform: rotate(45deg) translate(-0.5px, -1.2px) !important;
+				display: block !important;
+			}
+		}
+
+		&:disabled {
+			opacity: 0.5 !important;
+			cursor: not-allowed !important;
+		}
+	}
+
+	// Bootstrap custom checkbox compatibility
+	.custom-checkbox {
+		.custom-control-input ~ .custom-control-label::before {
+			background-color: rgba(255, 255, 255, 0.08) !important;
+			border: 1px solid rgba(255, 255, 255, 0.2) !important;
+			border-radius: 4px !important;
+			box-shadow: none !important;
+		}
+
+		.custom-control-input:checked ~ .custom-control-label::before {
+			background-color: #007bff !important;
+			border-color: #007bff !important;
+			background-image: none !important;
+		}
+
+		.custom-control-input:checked ~ .custom-control-label::after {
+			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23ffffff' d='M6.564.75L2.974 4.362 1.436 2.812 0 4.26 2.974 7.25 8 2.193z'/%3E%3C/svg%3E") !important;
+		}
+	}
+
+	// Global Modern Sharp Icon Styling
+	.icon {
+		stroke-width: 1.8px !important;
+		stroke-linecap: round !important;
+		stroke-linejoin: round !important;
+	}
+
+	// Fluent-style Sidebar Icons with custom glowing colors
+	.standard-sidebar-item {
+		.sidebar-item-icon {
+			display: inline-flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			background: rgba(255, 255, 255, 0.03) !important;
+			border: 1px solid rgba(255, 255, 255, 0.06) !important;
+			border-radius: 6px !important;
+			padding: 5px !important;
+			width: 24px !important;
+			height: 24px !important;
+			margin-right: 10px !important;
+			transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+
+			svg {
+				transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+			}
+		}
+
+		&:not(.active-sidebar):has(a:not(.section-break)):hover .sidebar-item-icon {
+			background: rgba(255, 255, 255, 0.08) !important;
+			border-color: rgba(255, 255, 255, 0.15) !important;
+			transform: scale(1.05) !important;
+		}
+
+		// Beautiful gradient colors based on order
+		&:nth-child(5n+1) .sidebar-item-icon svg { stroke: #00f2fe !important; filter: drop-shadow(0 0 3px rgba(0, 242, 254, 0.4)); }
+		&:nth-child(5n+2) .sidebar-item-icon svg { stroke: #f9d423 !important; filter: drop-shadow(0 0 3px rgba(249, 212, 35, 0.4)); }
+		&:nth-child(5n+3) .sidebar-item-icon svg { stroke: #b180fc !important; filter: drop-shadow(0 0 3px rgba(177, 128, 252, 0.4)); }
+		&:nth-child(5n+4) .sidebar-item-icon svg { stroke: #10b981 !important; filter: drop-shadow(0 0 3px rgba(16, 185, 129, 0.4)); }
+		&:nth-child(5n+5) .sidebar-item-icon svg { stroke: #ff4a5a !important; filter: drop-shadow(0 0 3px rgba(255, 74, 90, 0.4)); }
+	}
+
+	.active-sidebar {
+		.sidebar-item-icon {
+			background: rgba(255, 255, 255, 0.1) !important;
+			border-color: rgba(255, 255, 255, 0.2) !important;
+			
+			svg {
+				stroke: #ffffff !important;
+				filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6)) !important;
+			}
+		}
+	}
+
+	// Make list view table headers perfectly solid and eliminate overlapping
+	.list-row-container:first-child {
+		position: sticky !important;
+		top: 0 !important;
+		z-index: 10 !important;
+		background-color: var(--bg-color) !important;
+		background: var(--bg-color) !important;
+		border-bottom: 2px solid var(--border-color) !important;
+		border-radius: 0 !important;
+		margin-bottom: 8px !important;
+		padding-top: var(--padding-xs) !important;
+		padding-bottom: var(--padding-xs) !important;
+	}
+
+	.list-row-head {
+		background-color: var(--bg-color) !important;
+		background: var(--bg-color) !important;
+		color: var(--text-muted) !important;
+		font-weight: 600 !important;
+		font-size: var(--text-xs) !important;
+		letter-spacing: 0.05em !important;
+		text-transform: uppercase !important;
+		border: none !important;
+
+		.level-right {
+			background-color: var(--bg-color) !important;
+			background: var(--bg-color) !important;
+			border-left: none !important;
+		}
+	}
+
+	// switch
+	--switch-bg: var(--gray-500);
+
+	// date-picker
+	--date-active-text: var(--gray-100);
+	--date-active-bg: var(--gray-700);
+	--date-range-bg: var(--subtle-fg);
+
+	// grid
+	.grid-body .editable-row {
+		--control-bg: var(--gray-900);
+		--input-disabled-bg: var(--gray-800);
+	}
+	color-scheme: dark;
+
+	.frappe-card {
+		.btn-default {
+			background-color: var(--control-bg);
+
+			&:hover {
+				background-color: var(--fg-hover-color);
+			}
+		}
+	}
+
+	.modal,
+	.form-in-grid {
+		--control-bg: var(--gray-800);
+		--border-color: var(--gray-800);
+	}
+
+	.print-format {
+		--text-color: var(--gray-900);
+		--border-color: var(--gray-100);
+	}
+
+	.ql-editor {
+		color: var(--text-on-gray);
+		&.read-mode {
+			span:not(.mention),
+			p,
+			u,
+			strong {
+				background-color: inherit !important;
+				color: inherit !important;
+			}
+		}
+	}
+	.comment-input-wrapper .ql-editor.ql-blank::before {
+		color: var(--text-color);
+	}
+	// --appreciation-color: var(--dark-green-100);
+	// --appreciation-bg: var(--dark-green-600);
+	// --criticism-color: var(--red-100);
+	// --criticism-bg: var(--red-600);
+
+	// Frappe Charts Colors
+	.chart-container {
+		--charts-label-color: var(--gray-300);
+		--charts-axis-line-color: var(--subtle-fg);
+
+		--charts-stroke-width: 5px;
+		--charts-dataset-circle-stroke: #ffffff;
+		--charts-dataset-circle-stroke-width: var(--charts-stroke-width);
+
+		--charts-tooltip-title: var(--charts-label-color);
+		--charts-tooltip-label: var(--charts-label-color);
+		--charts-tooltip-value: white;
+		--charts-tooltip-bg: var(--gray-900);
+
+		--charts-legend-label: var(--charts-label-color);
+	}
+
+	// find better fix
+	.heatmap-chart {
+		g > rect[fill="#ebedf0"] {
+			fill: var(--gray-700);
+		}
+	}
+
+	.rating {
+		// rating
+		--star-fill: var(--gray-500);
+		.star-hover {
+			--star-fill: var(--gray-400);
+		}
+	}
+
+	// skeleton
+	--skeleton-bg: var(--gray-800);
+
+	--right-arrow-svg: url("data: image/svg+xml;utf8, <svg width='6' height='8' viewBox='0 0 6 8' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M1.25 7.5L4.75 4L1.25 0.5' stroke='white' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+
+	--left-arrow-svg: url("data: image/svg+xml;utf8, <svg width='6' height='8' viewBox='0 0 6 8' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M7.5 9.5L4 6l3.5-3.5' stroke='white' stroke-linecap='round' stroke-linejoin='round'></path></svg>");
+
+	::selection {
+		color: var(--text-color);
+		background: var(--gray-500);
+	}
+
+	$indicator-colors: green, cyan, blue, orange, yellow, gray, grey, red, pink, darkgrey, purple,
+		light-blue;
+	@each $color in $indicator-colors {
+		.indicator {
+			--indicator-dot-#{"" + $color}: var(--bg-#{$color});
+		}
+	}
+
+	.frappe-control .help-box {
+		color: var(--text-muted);
+
+		code {
+			background-color: var(--gray-800);
+			color: var(--gray-200);
+			border-radius: var(--border-radius-sm);
+			padding: 2px 6px;
+		}
+	}
+
+	.hljs {
+		background: var(--gray-800);
+		color: var(--gray-200);
+	}
+
+	.hljs-keyword,
+	.hljs-selector-tag,
+	.hljs-built_in {
+		color: var(--blue-300);
+	}
+
+	.hljs-string,
+	.hljs-title {
+		color: var(--yellow-200);
+	}
+
+	.hljs-number,
+	.hljs-literal {
+		color: var(--orange-300);
+	}
+
+	.hljs-comment {
+		color: var(--gray-500);
+	}
+
+	.hljs-meta,
+	.hljs-meta-keyword {
+		color: var(--gray-400);
+	}
+
+	.frappe-control pre,
+	.frappe-control pre code {
+		background-color: var(--gray-800);
+		color: var(--gray-200);
+	}
+}
+
+[data-theme="dark glass"] {
+	// Glassmorphic translucent variable definitions (Ink_Nation inspired)
+	--bg-color: #000000;
+	--fg-color: rgba(24, 24, 27, 0.45);
+	--card-bg: rgba(24, 24, 27, 0.35);
+	--modal-bg: rgba(24, 24, 27, 0.75);
+	--popover-bg: rgba(24, 24, 27, 0.85);
+	--control-bg: rgba(39, 39, 42, 0.3);
+	--control-bg-on-gray: rgba(39, 39, 42, 0.5);
+	--border-color: rgba(63, 63, 70, 0.35);
+	--border-primary: rgba(63, 63, 70, 0.5);
+	
+	// Typography & Readability (NextLevelBuilder UI/UX Pro Max rules)
+	// Eliminate dull text with ultra high contrast values
+	--text-neutral: #FAFAFA;
+	--text-color: #FAFAFA;
+	--heading-color: #FFFFFF;
+	--text-muted: #A1A1AA;
+	--text-light: #FAFAFA;
+	
+	--icon-stroke: #FAFAFA;
+
+	// Pure Black / Zinc Mesh Premium Background
+	body {
+		background: radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.03) 0%, transparent 60%),
+		            radial-gradient(circle at 85% 85%, rgba(24, 24, 27, 0.8) 0%, transparent 60%),
+		            #000000 !important;
+		background-attachment: fixed !important;
+	}
+
+	// Translucent Frosted Glass Components (Extended to cover Link lists & popups, and datepickers)
+	.frappe-card,
+	.widget,
+	.modal-content,
+	.form-in-grid,
+	.popover,
+	.dropdown-menu,
+	.awesomplete > [role="listbox"],
+	.awesomplete > ul,
+	.datepicker {
+		backdrop-filter: blur(24px) saturate(190%) !important;
+		-webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+		background-color: rgba(24, 24, 27, 0.85) !important;
+		border: 1px solid rgba(63, 63, 70, 0.4) !important;
+		box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.6) !important;
+	}
+
+	.datepicker--pointer {
+		background-color: rgba(24, 24, 27, 0.85) !important;
+	}
+
+	// Dynamic Widget Hover effects
+	.widget {
+		transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+		&:hover {
+			background-color: rgba(39, 39, 42, 0.45) !important;
+			border-color: rgba(63, 63, 70, 0.6) !important;
+			box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5) !important;
+			transform: translateY(-2px) !important;
+		}
+	}
+
+	// Frosted Navigation elements
+	.navbar {
+		background-color: rgba(0, 0, 0, 0.6) !important;
+		border-bottom: 1px solid rgba(63, 63, 70, 0.4) !important;
+		backdrop-filter: blur(24px) saturate(190%) !important;
+		-webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+	}
+	.body-sidebar {
+		background-color: rgba(24, 24, 27, 0.3) !important;
+		border-right: 1px solid rgba(63, 63, 70, 0.3) !important;
+		backdrop-filter: blur(24px) saturate(190%) !important;
+		-webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+	}
+	.page-container {
+		background-color: transparent !important;
+	}
+	.page-head {
+		background-color: rgba(0, 0, 0, 0.6) !important;
+		border-bottom: 1px solid rgba(63, 63, 70, 0.4) !important;
+		backdrop-filter: blur(24px) saturate(190%) !important;
+		-webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+	}
+	.active-sidebar {
+		background: rgba(255, 255, 255, 0.08) !important;
+		backdrop-filter: blur(5px) !important;
+		border: 1px solid rgba(255, 255, 255, 0.12) !important;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+	}
+
+	// Premium High-Contrast Ink_Nation Off-White Primary button
+	.btn-primary {
+		background: #F8FAFC !important;
+		border: 1px solid #FFFFFF !important;
+		color: #18181B !important;
+		font-weight: 600 !important;
+		box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15) !important;
+		transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+		
+		&:hover {
+			background: #FFFFFF !important;
+			color: #000000 !important;
+			box-shadow: 0 6px 20px rgba(255, 255, 255, 0.25) !important;
+			transform: translateY(-1px) !important;
+		}
+		&:active {
+			transform: translateY(1px) !important;
+		}
+		
+		.icon use, svg {
+			stroke: #18181B !important;
+			fill: none !important;
+		}
+	}
+
+	// Translucent frosted secondary buttons
+	.btn-default {
+		background-color: rgba(39, 39, 42, 0.3) !important;
+		border: 1px solid rgba(63, 63, 70, 0.4) !important;
+		color: #FAFAFA !important;
+		backdrop-filter: blur(4px) !important;
+		transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+		
+		&:hover {
+			background-color: rgba(39, 39, 42, 0.5) !important;
+			border-color: rgba(63, 63, 70, 0.6) !important;
+			color: #FFFFFF !important;
+		}
+	}
+
+	// Inputs & Form Controls
+	input, select, textarea, .form-control {
+		background-color: rgba(24, 24, 27, 0.4) !important;
+		border: 1px solid rgba(63, 63, 70, 0.4) !important;
+		color: #FFFFFF !important;
+		backdrop-filter: blur(8px) !important;
+		transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+		
+		&:focus {
+			background-color: rgba(24, 24, 27, 0.6) !important;
+			border-color: rgba(255, 255, 255, 0.6) !important;
+			box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15) !important;
+		}
+
+		// Explicit styling for native select dropdown options
+		& option {
+			background-color: #18181B !important;
+			color: #FAFAFA !important;
+			padding: 10px !important;
+		}
+	}
+
+	// Custom Checkbox and Tick Mark Styling to eliminate browser-default weirdness
+	input[type="checkbox"] {
+		appearance: none !important;
+		-webkit-appearance: none !important;
+		width: 16px !important;
+		height: 16px !important;
+		background-color: rgba(24, 24, 27, 0.5) !important;
+		border: 1px solid rgba(63, 63, 70, 0.8) !important;
+		border-radius: 4px !important;
+		display: inline-flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+		cursor: pointer !important;
+		position: relative !important;
+		vertical-align: middle !important;
+		transition: all 0.2s ease-in-out !important;
+		outline: none !important;
+		
+		&:checked {
+			background-color: #F8FAFC !important;
+			background-image: none !important; // clear background image gradients
+			border-color: #FFFFFF !important;
+			
+			&::after {
+				content: "" !important;
+				width: 9px !important;
+				height: 5px !important;
+				border-left: 2px solid #18181B !important;
+				border-bottom: 2px solid #18181B !important;
+				transform: rotate(-45deg) translate(0.5px, -0.5px) !important;
+				display: block !important;
+			}
+		}
+		
+		&:focus-visible {
+			box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25) !important;
+		}
+	}
+
+	// Bootstrap Custom Checkbox integration
+	.custom-checkbox {
+		.custom-control-input ~ .custom-control-label::before {
+			background-color: rgba(24, 24, 27, 0.5) !important;
+			border: 1px solid rgba(63, 63, 70, 0.8) !important;
+			border-radius: 4px !important;
+			box-shadow: none !important;
+		}
+		
+		.custom-control-input:checked ~ .custom-control-label::before {
+			background-color: #F8FAFC !important;
+			border-color: #FFFFFF !important;
+			background-image: none !important;
+		}
+
+		.custom-control-input:checked ~ .custom-control-label::after {
+			// Customize Bootstrap checkmark to use black tick mark on off-white box
+			background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2318181B' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e") !important;
+		}
+	}
+
+	// Frosted Glass List View Rows
+	.list-row-container {
+		background-color: rgba(24, 24, 27, 0.2) !important;
+		border: 1px solid rgba(63, 63, 70, 0.25) !important;
+		border-radius: var(--border-radius-md) !important;
+		margin-bottom: 6px !important;
+		transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+		
+		&:hover {
+			background-color: rgba(39, 39, 42, 0.35) !important;
+			border-color: rgba(63, 63, 70, 0.5) !important;
+			transform: translateY(-1px) !important;
+			box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+		}
+
+		.level-right {
+			background: transparent !important;
+			background-color: transparent !important;
+			border-left: none !important;
+			box-shadow: none !important;
+		}
+	}
+	
+	.list-row-head {
+		background-color: var(--bg-color) !important;
+		background: var(--bg-color) !important;
+		border: none !important;
+	}
+
+	// Glassmorphic Form Grid Rows
+	.grid-row {
+		background-color: rgba(24, 24, 27, 0.15) !important;
+		border: 1px solid rgba(63, 63, 70, 0.2) !important;
+		border-radius: 6px !important;
+		margin-bottom: 4px !important;
+		transition: all 0.2s ease-in-out !important;
+		
+		&:hover {
+			background-color: rgba(39, 39, 42, 0.3) !important;
+			border-color: rgba(63, 63, 70, 0.4) !important;
+		}
+	}
+}
